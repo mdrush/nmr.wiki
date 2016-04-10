@@ -1,5 +1,6 @@
 * [The Basics of NMR](https://www.cis.rit.edu/htbooks/nmr/)
 * [Principles of NMR](http://www.process-nmr.com/nmr1.htm)
+* [Fundamentals of NMR](http://qudev.ethz.ch/content/courses/phys4/studentspresentations/nmr/James_Fundamentals_of_NMR.pdf)
 * [Introductory NMR & MRI](https://www.youtube.com/playlist?list=PLD14D78BC61685BD7)
 * [Great info on MRI and NMR](http://web.eecs.umich.edu/~fessler/course/516/l/cm-mri-1-33.pdf)
 * [Pulsed NMR](https://www.physics.rutgers.edu/grad/506/Pulsed_NMR.pdf)
@@ -15,4 +16,8 @@
 
 [Bruker blog](http://www.theresonance.com/)
 
+[Miniature magnetic resonance system for point-of-care
+diagnostics](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3115660/pdf/nihms297486.pdf)  
+[Micro-NMR for Rapid Molecular Analysis of Human Tumor Samples](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3086073/)  
+[Chip-NMR biosensor for detection and molecular analysis of cells](http://www.ncbi.nlm.nih.gov/pubmed/18607350)  
 [FPGA-based NMR spectrometer](http://kuchem.kyoto-u.ac.jp/bun/indiv/takezo/opencorenmr/)
