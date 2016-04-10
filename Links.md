@@ -1,0 +1,18 @@
+* [The Basics of NMR](https://www.cis.rit.edu/htbooks/nmr/)
+* [Principles of NMR](http://www.process-nmr.com/nmr1.htm)
+* [Introductory NMR & MRI](https://www.youtube.com/playlist?list=PLD14D78BC61685BD7)
+* [Great info on MRI and NMR](http://web.eecs.umich.edu/~fessler/course/516/l/cm-mri-1-33.pdf)
+* [Pulsed NMR](https://www.physics.rutgers.edu/grad/506/Pulsed_NMR.pdf)
+* [Good overview](http://www.magnetic-resonance.org/contents.html)
+* [Spectrometer info](http://www-keeler.ch.cam.ac.uk/lectures/understanding/chapter_5.pdf)
+* [Quadrature detection](http://kom.aau.dk/group/05gr506/report/node29.html)
+
+[Background info with good references](http://mriquestions.com/who-discovered-nmr.html)  
+
+[Slides on probes](http://nmrwinterschool.com/pdfs/2013/lecture_materials/Stowe%20winterschool.pdf)
+
+[Interpretation info](http://www2.chem.uic.edu/chem343/Manuals/MainLabs/NMR_chem343-F12_Rev1.pdf)
+
+[Bruker blog](http://www.theresonance.com/)
+
+[FPGA-based NMR spectrometer](http://kuchem.kyoto-u.ac.jp/bun/indiv/takezo/opencorenmr/)
