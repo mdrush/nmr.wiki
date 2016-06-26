@@ -7,6 +7,7 @@
 * [Good overview](http://www.magnetic-resonance.org/contents.html)
 * [Spectrometer info](http://www-keeler.ch.cam.ac.uk/lectures/understanding/chapter_5.pdf)
 * [Quadrature detection](http://kom.aau.dk/group/05gr506/report/node29.html)
+* [Radiopaedia.org](http://radiopaedia.org/articles/mr-physics)
 
 [Background info with good references](http://mriquestions.com/who-discovered-nmr.html)  
 
