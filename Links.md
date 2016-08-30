@@ -11,6 +11,7 @@
 * http://www.abrazol.com/books/signals/
 * [Toward a table-top quantum computer](http://syntheticneurobiology.org/PDFs/00.11.maguire.pdf)
 * [Practical Guidelines for building a Magnetometer by Hobbyists](http://perso.infonie.be/j.g.delannoy/BAT/IntroductiontoMagnetometerTechnology1-2.pdf)
+(http://www.feynmanlectures.caltech.edu/II_35.html)
 
 (http://members.shaw.ca/jark/ProtonPrecessionMagnetometers.pdf)
 
